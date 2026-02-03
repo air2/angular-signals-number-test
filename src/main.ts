@@ -17,6 +17,9 @@ type SchemaType = z.infer<typeof schema>;
 @Component({
   selector: 'app-root',
   template: ` Hello world! 
+  <pre>
+   min: {{ f.age().min?.()}} 
+   </pre>
   <form> <input type="number" [formField]="f.age"></form>`,
   imports: [FormField],
 })
